@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>Notes</string>
+    <key>CFBundleIdentifier</key><string>local.callcaptions.english-russian</string>
+    <key>CFBundleName</key><string>Notes</string>
+    <key>CFBundleDisplayName</key><string>Notes</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.2</string>
+    <key>CFBundleVersion</key><string>3</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>NSMicrophoneUsageDescription</key><string>Notes uses your microphone to transcribe your side of the conversation.</string>
+    <key>NSScreenCaptureUsageDescription</key><string>Notes captures system audio to transcribe the conversation on this Mac.</string>
+    <key>NSAudioCaptureUsageDescription</key><string>Notes uses system audio to record and transcribe the conversation.</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Notes uses Apple Speech to transcribe audio on this Mac.</string>
+</dict>
+</plist>

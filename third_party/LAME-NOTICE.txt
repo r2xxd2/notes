@@ -1,0 +1,10 @@
+Notes invokes LAME 4.0 as a separate process for MP3 encoding.
+LAME is distributed under the GNU Library General Public License, version 2 or later.
+The exact upstream source is included as lame-4.0.tar.gz, unmodified.
+Upstream: https://lame.sourceforge.io/
+SHA-256: 3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb
+
+Build from the source directory with Apple Command Line Tools:
+MACOSX_DEPLOYMENT_TARGET=26.0 ac_cv_prog_cc_c23=no CFLAGS='-O2 -Wno-implicit-function-declaration' ./configure --enable-static --disable-shared --disable-decoder --disable-gtktest
+MACOSX_DEPLOYMENT_TARGET=26.0 make CPPFLAGS='-include locale.h'
+The executable is frontend/lame.
